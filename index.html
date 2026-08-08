@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El poder del Marketing de Influencers | Guía visual e interactiva</title>
+  <meta name="description"
+    content="Guía visual e interactiva sobre marketing de influencers: cómo funciona, tipos de creadores, casos reales y un quiz para descubrir tu perfil.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#7C3AED">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Open Graph / redes sociales -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="El poder del Marketing de Influencers">
+  <meta property="og:description"
+    content="Cómo funciona el marketing de influencers, tipos de creadores, casos reales y un quiz para descubrir tu perfil.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="El poder del Marketing de Influencers">
+  <meta name="twitter:description"
+    content="Guía visual e interactiva sobre marketing de influencers, con casos reales y un quiz interactivo.">
+
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%237C3AED'/%3E%3Ccircle cx='50' cy='50' r='46' fill='none' stroke='%23FFC93C' stroke-width='6'/%3E%3Ccircle cx='50' cy='42' r='9' fill='%23FBF6FF'/%3E%3Cpath d='M27 78c3-16 16-24 23-24s20 8 23 24' fill='none' stroke='%23FBF6FF' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E">
+
+  <!-- Fuentes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Script diferido: se ejecuta cuando el HTML ya está parseado -->
+  <script src="main.js" defer></script>
+</head>
+
+<body>
+
+  <a class="skip-link" href="#main">Saltar al contenido principal</a>
+
+  <header id="site-header">
+    <nav class="wrap" aria-label="Navegación principal">
+      <a href="#top" class="logo" aria-label="Ir al inicio">
+
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#explicacion">Qué es</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#video">Video</a></li>
+        <li><a href="#casos">Casos</a></li>
+        <li><a href="#quiz">Quiz</a></li>
+        <li><a href="#cta">Empieza ahora</a></li>
+      </ul>
+      <button class="burger" id="burger" type="button" aria-label="Abrir menú de navegación" aria-expanded="false"
+        aria-controls="navLinks">
+        <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">Guía para creadores y marcas</span>
+          <h1 id="hero-title">Descubre el poder del <span class="hl">Marketing de Influencers</span></h1>
+          <p class="lead">La forma en que las marcas conectan hoy con su audiencia ya no pasa por la publicidad
+            tradicional: pasa por personas reales, con comunidades reales. Aprende cómo funciona y cómo puedes
+            usarlo tú.</p>
+          <div class="hero-ctas">
+            <a href="#explicacion" class="btn btn-primary">Aprende más <span class="arrow"
+                aria-hidden="true">↓</span></a>
+            <a href="#quiz" class="btn btn-outline">Explora el quiz <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <b data-count="49" data-suffix="%">0</b>
+              <div><span class="stat-label">ROI mayor vs ads</span>
+                <p class="stat-desc">Las estrategias con influencers o contenido de creadores pueden generar un 49%
+                  más de retorno de inversión (ROI) que la publicidad tradicional/pagada.</p>
+              </div>
+            </div>
+            <div class="stat">
+              <b data-count="61" data-suffix="%">0</b>
+              <div><span class="stat-label">Marcas invirtiendo más</span>
+                <p class="stat-desc">Las marcas están aumentando su inversión en este tipo de estrategias, por
+                  ejemplo, colaboraciones con influencers, creadores de contenido o redes sociales.</p>
+              </div>
+            </div>
+            <div class="stat">
+              <b data-count="3.8" data-suffix="x">0</b>
+              <div><span class="stat-label">Más interacción</span>
+                <p class="stat-desc">Los microinfluencers pueden conseguir aproximadamente 3,8 veces más
+                  interacción (likes, comentarios, compartidos, respuestas, etc.) que otros perfiles más grandes.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="post-card card-a" id="likeCard" role="button" tabindex="0" aria-pressed="false"
+            aria-label="Dar like a la publicación de @sofia.creates">
+            <div class="ph">#OOTD ✨</div>
+            <div class="meta">
+              <div class="who"><span class="av"></span> @sofia.creates</div>
+              <div class="eng"><span id="likeCount">💜 1.204</span><span>💬 87</span></div>
+            </div>
+          </div>
+          <div class="post-card card-b" aria-hidden="true">
+            <div class="ph">Unboxing 📦</div>
+            <div class="meta">
+              <div class="who"><span class="av"></span> @nano.diego</div>
+              <div class="eng"><span>💜 342</span><span>💬 21</span></div>
+            </div>
+          </div>
+          <div class="post-card card-c" aria-hidden="true">
+            <div class="ph">Colab de marca 🤝</div>
+            <div class="meta">
+              <div class="who"><span class="av"></span> @laura.beauty</div>
+              <div class="eng"><span>💜 9.6K</span><span>💬 410</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUÉ ES / TIPOS DE CREADORES -->
+    <section class="explain wrap" id="explicacion" aria-labelledby="explain-title">
+      <div class="section-head reveal">
+        <span class="eyebrow">Fundamentos</span>
+        <h2 id="explain-title">¿Qué es el Marketing de Influencers?</h2>
+        <p>Es una estrategia en la que las marcas colaboran con creadores de contenido que ya tienen la confianza
+          de una comunidad, para promocionar productos o ideas de forma auténtica. Explora cómo funciona:</p>
+      </div>
+
+      <div class="acc-list reveal">
+        <div class="acc-item active">
+          <h3 class="acc-head">
+            <button type="button" class="acc-trigger" aria-expanded="true">
+              <span class="num" aria-hidden="true">01</span>
+              <span class="acc-title">¿Cómo funciona?</span>
+              <span class="acc-icon" aria-hidden="true">+</span>
+            </button>
+          </h3>
+          <div class="acc-body">
+            <div class="acc-body-in">Una marca identifica a un creador cuya audiencia coincide con su público
+              objetivo, define un mensaje o campaña, y el influencer lo comunica en su propio estilo: reels,
+              stories, videos o posts. El resultado se mide en alcance, interacción y conversiones.</div>
+            <div class="acc-visual acc-visual-1"><span class="acc-emoji" aria-hidden="true">🤝</span><span
+                class="acc-caption">Marca + creador + audiencia real</span></div>
+          </div>
+        </div>
+        <div class="acc-item">
+          <h3 class="acc-head">
+            <button type="button" class="acc-trigger" aria-expanded="false">
+              <span class="num" aria-hidden="true">02</span>
+              <span class="acc-title">¿Por qué funciona mejor que la publicidad tradicional?</span>
+              <span class="acc-icon" aria-hidden="true">+</span>
+            </button>
+          </h3>
+          <div class="acc-body">
+            <div class="acc-body-in">La audiencia confía más en una recomendación de alguien que sigue que en un
+              anuncio genérico. Se siente como una opinión, no como venta, lo que genera mayor cercanía y
+              credibilidad para la marca.</div>
+            <div class="acc-visual acc-visual-2"><span class="acc-emoji" aria-hidden="true">💬</span><span
+                class="acc-caption">Recomendación personal = mayor confianza que un anuncio</span></div>
+          </div>
+        </div>
+        <div class="acc-item">
+          <h3 class="acc-head">
+            <button type="button" class="acc-trigger" aria-expanded="false">
+              <span class="num" aria-hidden="true">03</span>
+              <span class="acc-title">Beneficios principales</span>
+              <span class="acc-icon" aria-hidden="true">+</span>
+            </button>
+          </h3>
+          <div class="acc-body">
+            <div class="acc-body-in">Mayor alcance segmentado, contenido auténtico reutilizable, mejora del
+              posicionamiento de marca, acceso a públicos específicos y, en general, un costo por resultado más
+              eficiente que muchos canales pagos tradicionales.</div>
+            <div class="acc-visual acc-visual-3"><span class="acc-emoji" aria-hidden="true">📈</span><span
+                class="acc-caption">Alcance + autenticidad + eficiencia de costo</span></div>
+          </div>
+        </div>
+        <div class="acc-item">
+          <h3 class="acc-head">
+            <button type="button" class="acc-trigger" aria-expanded="false">
+              <span class="num" aria-hidden="true">04</span>
+              <span class="acc-title">¿Cómo empezar como marca o creador?</span>
+              <span class="acc-icon" aria-hidden="true">+</span>
+            </button>
+          </h3>
+          <div class="acc-body">
+            <div class="acc-body-in">Define objetivos claros, elige el tipo de influencer adecuado a tu
+              presupuesto y publico, negocia términos transparentes y mide resultados con métricas reales, no solo
+              con seguidores.</div>
+            <div class="acc-visual acc-visual-4"><span class="acc-emoji" aria-hidden="true">🚀</span><span
+                class="acc-caption">Objetivos claros + métricas reales = campaña exitosa</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-head reveal mt-lg">
+        <span class="eyebrow">Tipos de creadores</span>
+        <h2>No todos los influencers son iguales</h2>
+        <p>El tamaño de la audiencia no es lo único que importa: la cercanía con la comunidad cambia según el tipo
+          de creador.</p>
+      </div>
+      <div class="types-grid">
+        <div class="type-card reveal" style="--w:35%">
+          <span class="label">Nano</span>
+          <div class="followers">1K–10K</div>
+          <h3>Nano-influencer</h3>
+          <p>Comunidad pequeña pero muy cercana. Alta confianza y engagement casi personal.</p>
+          <div class="bar"><i></i></div>
+        </div>
+        <div class="type-card reveal" style="--w:55%">
+          <span class="label">Micro</span>
+          <div class="followers">10K–100K</div>
+          <h3>Micro-influencer</h3>
+          <p>Enfoque específicos. Excelente relación costo-engagement es modelo de publicidad digital donde pagas
+            solo cuando un usuario realiza una acción específica en tu anuncio o publicación para marcas.</p>
+          <div class="bar"><i></i></div>
+        </div>
+        <div class="type-card reveal" style="--w:80%">
+          <span class="label">Macro</span>
+          <div class="followers">100K–1M</div>
+          <h3>Macro-influencer</h3>
+          <p>Gran alcance y producción más profesional. Ideal para campañas de visibilidad.</p>
+          <div class="bar"><i></i></div>
+        </div>
+        <div class="type-card reveal" style="--w:100%">
+          <span class="label">Mega / Celebrity</span>
+          <div class="followers">1M+</div>
+          <h3>Mega-influencer</h3>
+          <p>Alcance masivo y reconocimiento global, con inversión más alta por publicación.</p>
+          <div class="bar"><i></i></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERÍA -->
+    <section class="gallery" id="galeria" aria-labelledby="gallery-title">
+      <div class="wrap">
+        <div class="section-head reveal on-dark">
+          <span class="eyebrow">El detrás de cámaras</span>
+          <h2 id="gallery-title">El mundo visual de la creación de contenido</h2>
+          <p>Cada campaña nace de un set, una idea y una comunidad esperando el próximo post.</p>
+        </div>
+
+        <div class="gallery-grid reveal">
+
+          <div class="g-tile g2">
+            <div class="g-media">
+              <img src="IMG/2.jpeg" alt="Sesión de fotos de producto para una publicación patrocinada" loading="lazy">
+            </div>
+          </div>
+          <div class="g-tile g3">
+            <div class="g-media">
+              <img src="IMG/3.jpeg" alt="Influencer revisando estadísticas de una publicación en su teléfono"
+                loading="lazy">
+            </div>
+          </div>
+          <div class="g-tile g4">
+            <div class="g-media">
+              <img src="IMG/4.jpeg" alt="Set de grabación con cámara y trípode listo para una sesión de contenido"
+                loading="lazy">
+            </div>
+          </div>
+          <div class="g-tile g5">
+            <div class="g-media">
+              <img src="IMG/5.jpeg" alt="Creadora editando un video en su computador portátil" loading="lazy">
+            </div>
+          </div>
+          <div class="g-tile g6">
+            <div class="g-media">
+              <img src="IMG/6.jpeg" alt="Colaboración entre marca y creador durante una grabación" loading="lazy">
+            </div>
+          </div>
+          <div class="g-tile g7">
+            <div class="g-media">
+              <img src="IMG/8.jpeg" alt="Detrás de cámaras de una campaña de marketing de influencers" loading="lazy">
+            </div>
+          </div>
+          <div class="g-tile g8">
+            <div class="g-media">
+              <img src="IMG/9.jpeg" alt="Detrás de cámaras de una campaña de marketing de influencers" loading="lazy">
+            </div>
+          </div>
+          <div class="g-tile g9">
+            <div class="g-media">
+              <img src="IMG/10.jpeg" alt="Detrás de cámaras de una campaña de marketing de influencers" loading="lazy">
+            </div>
+          </div>
+
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- VIDEO -->
+    <section class="video-sec wrap" id="video" aria-labelledby="video-title">
+      <div class="section-head reveal">
+        <span class="eyebrow">Míralo en acción</span>
+        <h2 id="video-title">Marketing de Influencers en 3 minutos</h2>
+        <p>Un resumen visual y sencillo de cómo las marcas trabajan hoy con creadores de contenido.</p>
+      </div>
+      <div class="video-wrap reveal">
+        <div class="video-wrap">
+          <a href="https://www.youtube.com/watch?v=58xKgS2BkV4" target="_blank" class="video-link">
+            ▶ Ver video en YouTube
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CASOS -->
+    <section class="cases" id="casos" aria-labelledby="cases-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Casos reales</span>
+          <h2 id="cases-title">Historias de campañas que funcionaron</h2>
+          <p>Ejemplos inspirados en estrategias reales del sector, para entender el impacto en números.</p>
+        </div>
+        <div class="case-grid">
+          <article class="case-card reveal">
+            <div class="case-top c1">
+              <span class="tag">Moda · Micro-influencers</span>
+              <h3>Lanzamiento cápsula sostenible</h3>
+            </div>
+            <div class="case-body">
+              <p>Una marca emergente trabajó con 40 micro-influencers de moda consciente en vez de un solo rostro
+                famoso, generando contenido auténtico y diverso.</p>
+              <div class="case-metric">
+                <div><b>+186%</b><span>Tráfico web</span></div>
+                <div><b>4.2x</b><span>Retorno</span></div>
+              </div>
+            </div>
+          </article>
+          <article class="case-card reveal">
+            <div class="case-top c2">
+              <span class="tag">Belleza · Nano-influencers</span>
+              <h3>Reseñas honestas, ventas reales</h3>
+            </div>
+            <div class="case-body">
+              <p>Una marca de skincare envió producto a 200 nano-influencers locales y priorizó reseñas
+                espontáneas por encima de guiones cerrados.</p>
+              <div class="case-metric">
+                <div><b>32K</b><span>Menciones</span></div>
+                <div><b>+58%</b><span>Ventas</span></div>
+              </div>
+            </div>
+          </article>
+          <article class="case-card reveal">
+            <div class="case-top c3">
+              <span class="tag">Tech · Macro-influencer</span>
+              <h3>Demostración en vivo de producto</h3>
+            </div>
+            <div class="case-body">
+              <p>Un creador tech con 400K seguidores hizo un unboxing en vivo, generando conversación en tiempo
+                real y preguntas resueltas al instante.</p>
+              <div class="case-metric">
+                <div><b>1.1M</b><span>Vistas</span></div>
+                <div><b>+72K</b><span>Clics</span></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- INFOGRAFÍA -->
+    <section class="info wrap" id="cifras" aria-labelledby="info-title">
+      <div class="section-head reveal">
+        <span class="eyebrow">En cifras</span>
+        <h2 id="info-title">Por qué las marcas apuestan por esto</h2>
+        <p>Algunos datos clave que explican el crecimiento constante de esta estrategia.</p>
+      </div>
+      <div class="info-grid">
+        <div class="info-card reveal">
+          <div class="ico" style="--icon-bg:rgba(124,58,237,.12)" aria-hidden="true">🤝</div>
+          <h3>92%</h3>
+          <p>Confía más en recomendaciones de personas que en anuncios</p>
+        </div>
+        <div class="info-card reveal">
+          <div class="ico" style="--icon-bg:rgba(255,77,141,.12)" aria-hidden="true">📈</div>
+          <h3>5.2x</h3>
+          <p>Más engagement que la publicidad display tradicional</p>
+        </div>
+        <div class="info-card reveal">
+          <div class="ico" style="--icon-bg:rgba(0,217,163,.12)" aria-hidden="true">🎯</div>
+          <h3>77%</h3>
+          <p>De marcas usa micro-influencers por su público específico</p>
+        </div>
+        <div class="info-card reveal">
+          <div class="ico" style="--icon-bg:rgba(255,201,60,.18)" aria-hidden="true">🚀</div>
+          <h3>+25%</h3>
+          <p>Crecimiento anual de la industria de marketing con creadores</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ -->
+    <section class="quiz-sec" id="quiz" aria-labelledby="quiz-title">
+      <div class="wrap">
+        <div class="section-head reveal center on-dark text-white">
+          <span class="eyebrow">Ponte a prueba</span>
+          <h2 id="quiz-title">¿Qué tipo de influencer serías tú?</h2>
+          <p>Responde 4 preguntas rápidas y descubre tu perfil creador.</p>
+        </div>
+
+        <div class="quiz-box reveal">
+          <div id="quizStart" class="q-start">
+            <h3>🎬 Descubre tu perfil creador</h3>
+            <p>4 preguntas · 1 minuto · resultado inmediato</p>
+            <button class="btn btn-pink" id="startQuiz" type="button">Empezar quiz <span class="arrow"
+                aria-hidden="true">→</span></button>
+          </div>
+
+          <div id="quizPlay" style="display:none;">
+            <div class="quiz-progress" id="quizProgress"></div>
+            <div class="q-title">Pregunta <span id="qNum">1</span> de 4</div>
+            <div class="q-text" id="qText"></div>
+            <div class="q-options" id="qOptions"></div>
+            <div class="q-nav">
+              <button type="button" class="q-back" id="qBack">← Anterior</button>
+              <span class="q-hint">Toca una opción para continuar</span>
+            </div>
+          </div>
+
+          <div id="quizResult" class="q-result">
+            <div class="result-badge" id="resultEmoji" aria-hidden="true">✨</div>
+            <div class="q-title">Tu resultado</div>
+            <p class="result-title" id="resultTitle"></p>
+            <p class="result-desc" id="resultDesc"></p>
+            <button type="button" class="retry" id="retryQuiz">Volver a intentar ↻</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="cta-final wrap" id="cta" aria-labelledby="cta-title">
+      <span class="eyebrow reveal">Tu momento</span>
+      <h2 class="reveal" id="cta-title">¿Listo para crear tu propia estrategia de influencers?</h2>
+      <p class="reveal">Ya sea que quieras convertirte en creador o lanzar tu primera campaña de marca, el primer
+        paso es entender a tu comunidad.</p>
+      <div class="cta-btns reveal">
+        <a href="#explicacion" class="btn btn-primary">Crea tu estrategia <span class="arrow"
+            aria-hidden="true">→</span></a>
+        <a href="#quiz" class="btn btn-outline">Comienza ahora <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+  </main>
+
+  <a href="#quiz" class="float-cta" id="floatCta">
+    <span class="dot-live" aria-hidden="true"></span>
+    <span class="long">Descubre tu perfil</span>
+    <span class="arrow" aria-hidden="true">→</span>
+  </a>
+
+  <footer>
+    <div class="wrap">
+      <p>© 2026 Nicoll Rincón · Mariana Cruz</p>
+    </div>
+  </footer>
+
+</body>
+
+</html>

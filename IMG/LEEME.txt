@@ -1,0 +1,5 @@
+Coloca aquí tus imágenes originales:
+1.jpeg, 2.jpeg, 3.jpeg, 4.jpeg, 5.jpeg, 6.jpeg, 8.jpeg
+
+Estas son las mismas rutas que ya usaba tu sitio original (carpeta IMG/),
+así que solo necesitas copiar tus archivos de imagen existentes a esta carpeta.
